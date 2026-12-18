@@ -13,4 +13,4 @@ Automotive vehicle–cloud platforms · Applied machine learning
 
 9+ years delivering in-vehicle and cloud-side automotive software for the Volkswagen Group, spanning product ownership, systems integration and cross-brand delivery. More recently, applied machine learning and MLOps through verified coursework and hands-on projects.
 
-Open-source projects are in my pinned repositories below.
+Open-source projects are in my pinned repositories.
